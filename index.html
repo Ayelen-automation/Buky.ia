@@ -5,453 +5,887 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="BUKY.IA - Sistemas web estratégicos orientados a la conversión. Transformamos tu presencia digital en una máquina de generar oportunidades comerciales reales para PYMEs y profesionales.">
+        content="BUKY.IA - Estudio especializado en desarrollo web estratégico: Landing pages de alta conversión, catálogos interactivos, páginas web empresariales y sitios para emprendimientos. 100% responsive y máxima seguridad.">
     <meta name="keywords"
-        content="sistemas web, conversión, landing page profesional, automatización, desarrollo web, marketing digital, PYME, profesionales">
+        content="desarrollo web mendoza, landing page, catalogos web, paginas web empresariales, sitios web emprendimientos, diseño web responsive, seguridad web, buky ia">
     <meta name="author" content="BUKY.IA">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="BUKY.IA - Sistemas Web Estratégicos Orientados a la Conversión">
+    <meta property="og:title" content="BUKY.IA | Desarrollo Web Estratégico & Responsive">
     <meta property="og:description"
-        content="Transformamos tu presencia digital en una máquina de generar oportunidades comerciales reales">
+        content="Desarrollo de landing pages, catálogos web, sitios empresariales y para emprendimientos. Diseño responsive, seguridad y orientación a resultados.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://buky-ia.vercel.app">
+    <meta property="og:image" content="logo.jpg">
 
-    <title>BUKY.IA - Sistemas Web Estratégicos Orientados a la Conversión</title>
+    <title>BUKY.IA | Desarrollo Web Estratégico, Catálogos & Landing Pages</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="logo.jpg">
 
-    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Sora (Headings) & Manrope (Body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Structured Data - Organization -->
+    <!-- Font Awesome / Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data - LocalBusiness / Organization -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "BUKY.IA",
+      "@type": "ProfessionalService",
+      "name": "BUKY.IA - Desarrollo Web",
       "url": "https://buky-ia.vercel.app",
       "logo": "https://buky-ia.vercel.app/logo.jpg",
-      "description": "Sistemas web estratégicos orientados a la conversión para PYMEs y profesionales",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+54-9261-338-7829",
-        "contactType": "Sales",
-        "availableLanguage": "Spanish"
+      "description": "Estudio especializado en desarrollo web estratégico, landing pages, catálogos digitales y sitios corporativos.",
+      "telephone": "+54-9261-338-7829",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mendoza",
+        "addressCountry": "AR"
       },
-      "sameAs": [
-        "https://linkedin.com/in/maría-ayelén-segreti-650998399/"
-      ]
+      "priceRange": "$$"
     }
     </script>
 </head>
 
 <body>
-    <!-- Brand Positioning Header -->
+    <!-- Background Ambient Glow Orbs -->
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
+    <div class="ambient-glow glow-3" aria-hidden="true"></div>
+
+    <!-- Top Announcement Bar -->
     <div class="top-bar">
-        <p>Sistemas web estratégicos que generan resultados reales</p>
+        <div class="container top-bar-content">
+            <span class="pulse-indicator"></span>
+            <p><strong>Desarrollo Web de Alto Calibre</strong> • Diseño 100% Responsive, Seguridad SSL y Orientación a Resultados</p>
+            <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20cotizar%20un%20proyecto%20web" target="_blank" rel="noopener noreferrer" class="top-bar-link">
+                Cotizá tu web hoy <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
     </div>
 
-    <!-- Navigation Menu -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <div class="nav-brand">
-                <span class="brand-text">BUKY.IA</span>
+    <!-- Main Navigation Bar -->
+    <header class="header">
+        <nav class="navbar" id="navbar">
+            <div class="container nav-container">
+                <a href="#inicio" class="nav-brand">
+                    <span class="brand-text">BUKY<span class="brand-accent">.IA</span></span>
+                    <span class="brand-tag">WEB DEV</span>
+                </a>
+
+                <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="nav-menu-wrapper" id="navMenu">
+                    <ul class="nav-menu">
+                        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                        <li><a href="#servicios" class="nav-link">Servicios Web</a></li>
+                        <li><a href="#diferenciales" class="nav-link">Estándares</a></li>
+                        <li><a href="#portafolio" class="nav-link">Portafolio</a></li>
+                        <li><a href="#proceso" class="nav-link">Metodología</a></li>
+                        <li><a href="#faq" class="nav-link">Preguntas</a></li>
+                    </ul>
+                    <div class="nav-cta-wrapper">
+                        <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20solicitar%20un%20presupuesto%20para%20mi%20sitio%20web"
+                            class="btn btn-emerald-outline nav-btn" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+                        </a>
+                    </div>
+                </div>
             </div>
-            <button class="hamburger" id="hamburger" aria-label="Menú">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#servicios">Soluciones</a></li>
-                <li><a href="#proceso">Proceso</a></li>
-                <li><a href="#faq">Preguntas</a></li>
-                <li><a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20solicitar%20un%20diagn%C3%B3stico%20gratuito"
-                        class="nav-cta" target="_blank" rel="noopener noreferrer">Solicitar diagnóstico</a></li>
-            </ul>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
     <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/5492613387829" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
-        aria-label="Contactar por WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor">
-            <path
-                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
-        </svg>
+    <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20informaci%C3%B3n%20sobre%20desarrollo%20web" 
+       class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <span class="whatsapp-tooltip">¿Conversamos sobre tu web?</span>
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-badge-dot"></span>
     </a>
 
-    <!-- Hero Section -->
-    <section class="hero" id="inicio">
-        <div class="container">
-            <h1 class="hero-title">Tu web debe generar clientes, no solo verse bien.</h1>
-            <div class="hero-content-wrapper">
-                <p class="hero-subtitle">Desarrollamos sistemas web estratégicos orientados a captación, conversión y
-                    automatización para negocios que buscan resultados reales.</p>
-                <ul class="hero-bullets">
-                    <li>Estructura optimizada para conversión</li>
-                    <li>Automatización inteligente de consultas</li>
-                    <li>Diseño estratégico enfocado en resultados</li>
-                </ul>
-            </div>
-            <div class="hero-cta-group">
-                <div class="cta-wrapper">
-                    <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20estrat%C3%A9gico"
-                        class="cta-button primary" target="_blank" rel="noopener noreferrer">Agendar diagnóstico
-                        estratégico</a>
-                    <span class="cta-microtext">Evaluación gratuita • Sin compromiso</span>
-                </div>
-                <!-- <a href="#proceso" class="cta-button secondary">Ver metodología</a> -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Metrics / Social Proof Section (New) -->
-    <section class="metrics-section">
-        <div class="container">
-            <div class="metrics-grid">
-                <div class="metric-item">
-                    <span class="metric-number">100%</span>
-                    <span class="metric-label">Enfoque en Conversión</span>
-                </div>
-                <div class="metric-item">
-                    <span class="metric-number">+15</span>
-                    <span class="metric-label">Proyectos Desarrollados</span>
-                </div>
-                <div class="metric-item">
-                    <span class="metric-number">24/7</span>
-                    <span class="metric-label">Automatización Activa</span>
-                </div>
-                <div class="metric-item">
-                    <span class="metric-number">10/10</span>
-                    <span class="metric-label">Estructura Optimizada</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Problem Statement Section -->
-    <section class="problem-section">
-        <div class="container">
-            <div class="section-header">
-                <h2>¿Tu web realmente está generando clientes?</h2>
-                <p class="section-subtitle">Muchos sitios reciben visitas pero no convierten. No tienen estrategia, no
-                    tienen estructura y no automatizan resultados.</p>
-            </div>
-
-            <div class="problem-checklist-container">
-                <ul class="problem-checklist">
-                    <li>
-                        <span class="icon-cross">✕</span>
-                        <span>Visitas sin conversión ni seguimiento</span>
-                    </li>
-                    <li>
-                        <span class="icon-cross">✕</span>
-                        <span>Sin estructura estratégica clara</span>
-                    </li>
-                    <li>
-                        <span class="icon-cross">✕</span>
-                        <span>No automatizan consultas frecuentes</span>
-                    </li>
-                    <li>
-                        <span class="icon-cross">✕</span>
-                        <span>No generan resultados comerciales medibles</span>
-                    </li>
-                </ul>
-            </div>
-
-            <p class="problem-statement-strong">Un sitio sin conversión no es una inversión, es solo presencia.</p>
-        </div>
-    </section>
-
-    <!-- Services Section (Re-formulated) -->
-    <section class="services-section" id="servicios">
-        <div class="container">
-            <div class="section-header">
-                <h2>Soluciones Estratégicas</h2>
-                <p class="section-subtitle">No listamos servicios aislados, ofrecemos soluciones integrales.</p>
-            </div>
-
-            <div class="services-grid-new">
-                <!-- Service 1 -->
-                <div class="service-item">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path
-                                d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                        </svg>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="inicio">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-pill">
+                        <span class="badge-dot"></span>
+                        <span>Estudio Especializado en Desarrollo Web</span>
                     </div>
-                    <h3>Sistema Web de Captación</h3>
-                    <p class="service-desc">Landing pages diseñadas específicamente para transformar visitas en
-                        consultas reales y cualificadas.</p>
-                    <div class="service-result">
-                        <strong>Resultado:</strong> Incremento en tasa de conversión.
-                    </div>
-                </div>
 
-                <!-- Service 2 -->
-                <div class="service-item">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path
-                                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                        </svg>
-                    </div>
-                    <h3>Web Institucional Estratégica</h3>
-                    <p class="service-desc">Presencia profesional con estructura orientada a autoridad, confianza y
-                        conversión a largo plazo.</p>
-                    <div class="service-result">
-                        <strong>Resultado:</strong> Posicionamiento de marca y autoridad.
-                    </div>
-                </div>
+                    <h1 class="hero-title">
+                        Tu negocio necesita una web que <span class="gradient-text">genere clientes</span>, no solo que exista.
+                    </h1>
 
-                <!-- Service 3 -->
-                <div class="service-item">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path
-                                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-                            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                    </div>
-                    <h3>Automatización de Procesos</h3>
-                    <p class="service-desc">Integración con formularios, WhatsApp y CRMs para reducir tareas manuales y
-                        mejorar la respuesta.</p>
-                    <div class="service-result">
-                        <strong>Resultado:</strong> Ahorro de tiempo y gestión eficiente.
-                    </div>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="service-item">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M13 10V3L4 14h7v7l9-11h-7z" />
-                        </svg>
-                    </div>
-                    <h3>Optimización y Soporte</h3>
-                    <p class="service-desc">Mejora continua de rendimiento y conversión. Tu sitio no queda estático,
-                        evoluciona.</p>
-                    <div class="service-result">
-                        <strong>Resultado:</strong> Máximo rendimiento constante.
-                    </div>
-                </div>
-            </div>
-
-            <!-- Mid-page CTA -->
-            <div class="cta-center-wrapper">
-                <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20sus%20soluciones"
-                    class="cta-button primary" target="_blank" rel="noopener noreferrer">Solicitar propuesta
-                    personalizada</a>
-                <div class="cta-microtext"
-                    style="color: var(--color-text-secondary); margin-top: 10px; font-size: 0.9em;">Adaptada a tus
-                    objetivos comerciales</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Us Section (New) -->
-    <section class="about-section" id="nosotros">
-        <div class="container">
-            <div class="about-content">
-                <div class="about-text">
-                    <h2>Más que diseño, compromiso estratégico</h2>
-                    <p>En <strong>BUKY.IA</strong> no improvisamos. Con <strong>2 años de trayectoria</strong> ayudando
-                        a negocios a digitalizarse, entendemos que tu sitio web es el activo más valioso de tu empresa.
+                    <p class="hero-subtitle">
+                        Creamos plataformas web estratégicas: <strong>landing pages de alta conversión</strong>, <strong>catálogos interactivos</strong>, <strong>páginas empresariales</strong> y <strong>sitios para emprendimientos</strong>. Diseñadas a medida, con seguridad SSL y adaptación perfecta a celulares, tablets y computadoras.
                     </p>
-                    <p>Nos tomamos muy en serio cada línea de código y cada decisión de diseño. Nuestro enfoque es
-                        pragmático: eliminamos el "ruido" y nos centramos en lo que realmente hace crecer tu
-                        facturación: estructura, velocidad y conversión.</p>
-                </div>
-                <div class="about-stats-mini">
-                    <div class="mini-stat">
-                        <span class="ms-num">2+</span>
-                        <span class="ms-label">Años de Trayectoria</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Why Us Section -->
-    <section class="why-us-section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Por qué trabajar con buky.ia</h2>
-            </div>
+                    <div class="hero-actions">
+                        <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20solicitar%20un%20presupuesto%20a%20medida%20para%20mi%20p%C3%A1gina%20web"
+                            class="btn btn-emerald-solid btn-lg" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+                        </a>
+                        <a href="#portafolio" class="btn btn-ghost btn-lg">
+                            <i class="fa-solid fa-laptop-code"></i> Ver caso de éxito
+                        </a>
+                    </div>
 
-            <div class="differentiators-grid">
-                <div class="diff-card">
-                    <h3>Enfoque en Resultados</h3>
-                    <p>No solo diseñamos, construimos herramientas de venta.</p>
+                    <div class="hero-trust-bar">
+                        <div class="trust-item">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                            <span>100% Responsive</span>
+                        </div>
+                        <div class="trust-separator">•</div>
+                        <div class="trust-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Seguridad & SSL</span>
+                        </div>
+                        <div class="trust-separator">•</div>
+                        <div class="trust-item">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span>Carga Ultrarrápida</span>
+                        </div>
+                        <div class="trust-separator">•</div>
+                        <div class="trust-item">
+                            <i class="fa-solid fa-headset"></i>
+                            <span>Soporte Directo</span>
+                        </div>
+                    </div>
                 </div>
-                <div class="diff-card">
-                    <h3>Estrategia de Conversión</h3>
-                    <p>Cada pixel tiene un propósito: convertir visitas en clientes.</p>
-                </div>
-                <div class="diff-card">
-                    <h3>Automatización Integrada</h3>
-                    <p>Conectamos tu web con tu proceso de ventas real.</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials-section" id="testimonios">
-        <div class="container">
-            <div class="section-header">
-                <h2>Autoridad y Confianza</h2>
-                <p class="section-subtitle">Lo que dicen quienes ya trabajan con sistemas estratégicos.</p>
-            </div>
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">"El enfoque está totalmente orientado a conversión. Resultados concretos
-                        desde el primer mes."</p>
-                    <div class="testimonial-meta">
-                        <p class="testimonial-author">Sofía Martínez</p>
-                        <p class="testimonial-role">Directora Comercial</p>
+                <!-- Hero Visual: Modern Tech Device Mockup with Floating Badges -->
+                <div class="hero-visual-wrapper">
+                    <div class="browser-frame hero-browser">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <div class="browser-address-bar">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>https://tu-marca.com</span>
+                                <span class="status-chip">ONLINE</span>
+                            </div>
+                        </div>
+                        <div class="browser-body">
+                            <div class="preview-hero-mockup">
+                                <div class="mockup-header-bar">
+                                    <div class="mockup-logo"></div>
+                                    <div class="mockup-nav-lines">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                    <div class="mockup-btn"></div>
+                                </div>
+                                <div class="mockup-hero-grid">
+                                    <div class="mockup-text-side">
+                                        <div class="mockup-tag"></div>
+                                        <div class="mockup-h1"></div>
+                                        <div class="mockup-h1 short"></div>
+                                        <div class="mockup-p"></div>
+                                        <div class="mockup-p short"></div>
+                                        <div class="mockup-cta-row">
+                                            <div class="mockup-btn-primary"></div>
+                                            <div class="mockup-btn-secondary"></div>
+                                        </div>
+                                    </div>
+                                    <div class="mockup-visual-side">
+                                        <div class="mockup-card-main">
+                                            <div class="mockup-stat-circle">
+                                                <i class="fa-solid fa-chart-line"></i>
+                                            </div>
+                                            <div class="mockup-stat-text">
+                                                <span>Conversión Optimizada</span>
+                                                <strong>+340% Consultas</strong>
+                                            </div>
+                                        </div>
+                                        <div class="mockup-card-sub">
+                                            <div class="mockup-chip"><i class="fa-solid fa-shield-check"></i> SSL Blindado</div>
+                                            <div class="mockup-chip"><i class="fa-brands fa-whatsapp"></i> Chat Directo</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">"Se nota criterio técnico y foco en resultados. Servicio impecable y
-                        comunicación directa."</p>
-                    <div class="testimonial-meta">
-                        <p class="testimonial-author">Mauro Meneses</p>
-                        <p class="testimonial-role">CEO, Estudio Contable</p>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">"La inversión se recuperó en menos de dos meses. Automatizaron todo
-                        nuestro proceso de consultas."</p>
-                    <div class="testimonial-meta">
-                        <p class="testimonial-author">María Suárez</p>
-                        <p class="testimonial-role">Fundadora, Consultora Legal</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- FAQ Section -->
-    <section class="faq-section" id="faq">
-        <div class="container">
-            <div class="section-header">
-                <h2>Preguntas Frecuentes</h2>
-            </div>
-            <div class="faq-accordion">
-                <div class="faq-item">
-                    <button class="faq-question">
-                        ¿Qué necesito para empezar?
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Solo necesitamos tener una reunión breve para entender tu negocio y objetivos. Nosotros nos
-                            encargamos de la estructura, diseño y configuración técnica.</p>
+                    <!-- Floating Badge 1 -->
+                    <div class="floating-badge badge-top-left">
+                        <div class="badge-icon-box">
+                            <i class="fa-solid fa-arrows-split-up-and-left"></i>
+                        </div>
+                        <div class="badge-text-box">
+                            <span class="badge-subtitle">Diseño Adaptable</span>
+                            <strong class="badge-title">Móvil, Tablet & PC</strong>
+                        </div>
                     </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        ¿Cuánto tiempo demora el desarrollo?
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Nuestros sistemas estratégicos están diseñados para implementarse rápido, generalmente entre
-                            7 y 14 días hábiles dependiendo la complejidad.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        ¿Tengo que pagar mantenimiento mensual?
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>No obligatoriamente. Entregamos el sitio listo para usar. Ofrecemos planes de soporte
-                            opcionales si deseás mejoras continuas y asistencia técnica.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        ¿El sitio funciona en celulares?
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Absolutamente. Desarrollamos con enfoque "Mobile First", garantizando que la experiencia sea
-                            perfecta y rápida en todos los dispositivos móviles.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        ¿Puedo conectar mi WhatsApp?
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Sí, es parte fundamental de nuestra estrategia de conversión. Integramos botones y
-                            formularios directos a tu WhatsApp Business.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Final CTA Section -->
-    <section class="final-cta-section">
-        <div class="container">
-            <h2>¿Listo para transformar tu presencia digital?</h2>
-            <p class="final-cta-text">Dejá de perder oportunidades. Empezá a generar consultas calificadas hoy mismo.
-            </p>
-            <div class="final-cta-buttons">
-                <div class="cta-wrapper">
-                    <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20una%20web%20que%20genere%20clientes"
-                        class="cta-button large primary" target="_blank" rel="noopener noreferrer">
-                        Quiero una web que genere clientes
+                    <!-- Floating Badge 2 -->
+                    <div class="floating-badge badge-bottom-right">
+                        <div class="badge-icon-box icon-emerald">
+                            <i class="fa-solid fa-bolt-lightning"></i>
+                        </div>
+                        <div class="badge-text-box">
+                            <span class="badge-subtitle">Rendimiento Web</span>
+                            <strong class="badge-title">Carga en &lt; 1.2 segundos</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Pillars Section -->
+        <section class="section pillars-section" id="nosotros">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">NUESTRA PROMESA DE CALIDAD</span>
+                    <h2 class="section-title">
+                        Detrás de cada proyecto hay una meta de negocio.<br>
+                        <span class="gradient-text">Nosotros construimos la herramienta web para alcanzarla.</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        No hacemos sitios de adorno. Desarrollamos páginas pensadas en la psicología del usuario, con código limpio y preparadas para generar ventas.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <div class="pillar-icon">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="pillar-title">Diseño UI/UX de Alto Impacto</h3>
+                        <p class="pillar-desc">
+                            Estética moderna y limpia con jerarquía visual calculada para transmitir autoridad y guiar al usuario hacia la acción de compra o contacto.
+                        </p>
+                        <div class="pillar-bullet"><i class="fa-solid fa-check"></i> Primera impresión profesional</div>
+                    </div>
+
+                    <div class="pillar-card highlight-card">
+                        <div class="card-featured-badge">RECOMENDADO</div>
+                        <div class="pillar-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="pillar-title">Código Limpio & Velocidad</h3>
+                        <p class="pillar-desc">
+                            Construcción optimizada sin plantillas pesadas. Carga instantánea que mejora tu posicionamiento en Google y retiene a tus visitas.
+                        </p>
+                        <div class="pillar-bullet"><i class="fa-solid fa-check"></i> Rendimiento técnico garantizado</div>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon">
+                            <i class="fa-solid fa-shield-virus"></i>
+                        </div>
+                        <h3 class="pillar-title">Seguridad & 100% Responsive</h3>
+                        <p class="pillar-desc">
+                            Certificados SSL, buenas prácticas de desarrollo y navegación fluida en todos los dispositivos: celulares, tablets y monitores de escritorio.
+                        </p>
+                        <div class="pillar-bullet"><i class="fa-solid fa-check"></i> Blindaje y soporte técnico</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section (100% Focused on Web Development) -->
+        <section class="section services-section" id="servicios">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">SOLUCIONES DIGITALES A MEDIDA</span>
+                    <h2 class="section-title">
+                        Especialistas en <span class="gradient-text">desarrollo web estratégico</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Desarrollamos el formato web exacto que tu modelo de negocio necesita para diferenciarse y convertir visitas en consultas reales.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1: Landing Pages -->
+                    <div class="service-card">
+                        <div class="service-header">
+                            <span class="service-chip">Para Campañas & Conversión</span>
+                            <div class="service-icon">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                        </div>
+                        <h3 class="service-title">Landing Pages de Alta Conversión</h3>
+                        <p class="service-description">
+                            Páginas de aterrizaje diseñadas estratégicamente con un solo propósito: transformar visitas en leads, ventas directas o reservas sin fugas de atención.
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check-double"></i> Estructura y copywriting orientado a venta</li>
+                            <li><i class="fa-solid fa-check-double"></i> Llamadas a la acción (CTAs) estratégicas</li>
+                            <li><i class="fa-solid fa-check-double"></i> Integración directa a WhatsApp y formularios ágiles</li>
+                            <li><i class="fa-solid fa-check-double"></i> Optimización para pauta publicitaria (Meta & Google Ads)</li>
+                        </ul>
+                        <div class="service-footer">
+                            <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20cotizar%20el%20desarrollo%20de%20una%20Landing%20Page%20de%20alta%20conversi%C3%B3n" 
+                               class="btn btn-emerald-outline btn-block" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-whatsapp"></i> Cotizar Landing Page
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 2: Catálogos Web -->
+                    <div class="service-card highlight-service">
+                        <div class="service-header">
+                            <span class="service-chip chip-glow">Para Comercios & Gastronomía</span>
+                            <div class="service-icon">
+                                <i class="fa-solid fa-book-open-reader"></i>
+                            </div>
+                        </div>
+                        <h3 class="service-title">Catálogos Web & Menús Digitales</h3>
+                        <p class="service-description">
+                            Exhibí tus productos o cartas de manera visual, elegante e interactiva. Los clientes seleccionan lo que desean y te envían el pedido listo a WhatsApp.
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check-double"></i> Selección de ítems y carrito sin complicaciones</li>
+                            <li><i class="fa-solid fa-check-double"></i> Enlace directo de pedido con detalle a WhatsApp</li>
+                            <li><i class="fa-solid fa-check-double"></i> Organización por categorías, filtros y fotos HD</li>
+                            <li><i class="fa-solid fa-check-double"></i> Carga ágil desde el celular de tus clientes</li>
+                        </ul>
+                        <div class="service-footer">
+                            <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20cotizar%20un%20Cat%C3%A1logo%20Web%20o%20Men%C3%BA%20Digital" 
+                               class="btn btn-emerald-solid btn-block" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-whatsapp"></i> Cotizar Catálogo Web
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 3: Páginas Web Empresariales -->
+                    <div class="service-card">
+                        <div class="service-header">
+                            <span class="service-chip">Autoridad & Presencia Corporativa</span>
+                            <div class="service-icon">
+                                <i class="fa-solid fa-building-columns"></i>
+                            </div>
+                        </div>
+                        <h3 class="service-title">Páginas Web Empresariales</h3>
+                        <p class="service-description">
+                            Sitios institucionales multi-sección para empresas, estudios, firmas y profesionales que necesitan proyectar máxima credibilidad y solvencia.
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check-double"></i> Presentación de servicios, historia, equipo y clientes</li>
+                            <li><i class="fa-solid fa-check-double"></i> Secciones corporativas escalables con blog o casos</li>
+                            <li><i class="fa-solid fa-check-double"></i> Formularios formales de contacto y cotización B2B</li>
+                            <li><i class="fa-solid fa-check-double"></i> Integración de mapa, correos corporativos y redes</li>
+                        </ul>
+                        <div class="service-footer">
+                            <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20cotizar%20una%20P%C3%A1gina%20Web%20Empresarial" 
+                               class="btn btn-emerald-outline btn-block" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-whatsapp"></i> Cotizar Web Empresarial
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 4: Sitios para Emprendimientos -->
+                    <div class="service-card">
+                        <div class="service-header">
+                            <span class="service-chip">Lanzamiento & Crecimiento</span>
+                            <div class="service-icon">
+                                <i class="fa-solid fa-rocket"></i>
+                            </div>
+                        </div>
+                        <h3 class="service-title">Sitios Web para Emprendimientos</h3>
+                        <p class="service-description">
+                            La solución perfecta para marcas nuevas que quieren dar el salto de "solo tener redes sociales" a poseer su propia casa digital profesional.
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check-double"></i> Inversión accesible y entrega en tiempo récord</li>
+                            <li><i class="fa-solid fa-check-double"></i> Identidad visual alineada a tu marca y estilo</li>
+                            <li><i class="fa-solid fa-check-double"></i> Integración fluida con Instagram, WhatsApp y TikTok</li>
+                            <li><i class="fa-solid fa-check-double"></i> Base técnica preparada para escalar a tienda o catálogo</li>
+                        </ul>
+                        <div class="service-footer">
+                            <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20cotizar%20un%20Sitio%20Web%20para%20mi%20Emprendimiento" 
+                               class="btn btn-emerald-outline btn-block" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-whatsapp"></i> Cotizar para Emprendimiento
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Standards / Responsiveness & Security Banner -->
+        <section class="section standards-section" id="diferenciales">
+            <div class="container">
+                <div class="standards-banner">
+                    <div class="standards-content">
+                        <span class="section-tag">CALIDAD SIN CONCESIONES</span>
+                        <h2 class="standards-title">
+                            Desarrollado para lucirse en <span class="gradient-text">cualquier pantalla</span> y proteger tu marca.
+                        </h2>
+                        <p class="standards-description">
+                            Más del 85% de tus clientes navegarán desde un smartphone. Por eso aplicamos metodología <strong>Mobile-First</strong>: cada botón, texto e imagen responde con naturalidad en teléfonos móviles, tablets y monitores panorámicos.
+                        </p>
+                        <div class="standards-list">
+                            <div class="standard-pill">
+                                <i class="fa-solid fa-mobile"></i> 100% Celulares
+                            </div>
+                            <div class="standard-pill">
+                                <i class="fa-solid fa-tablet-screen-button"></i> Tablets
+                            </div>
+                            <div class="standard-pill">
+                                <i class="fa-solid fa-desktop"></i> Ordenadores
+                            </div>
+                            <div class="standard-pill">
+                                <i class="fa-solid fa-shield-halved"></i> Certificado SSL
+                            </div>
+                            <div class="standard-pill">
+                                <i class="fa-solid fa-gauge-high"></i> Carga Inmediata
+                            </div>
+                        </div>
+                    </div>
+                    <div class="standards-visual">
+                        <div class="device-icons-grid">
+                            <div class="device-box">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                                <span>Móviles</span>
+                            </div>
+                            <div class="device-box">
+                                <i class="fa-solid fa-tablet"></i>
+                                <span>Tablets</span>
+                            </div>
+                            <div class="device-box">
+                                <i class="fa-solid fa-laptop"></i>
+                                <span>Laptops</span>
+                            </div>
+                            <div class="device-box active">
+                                <i class="fa-solid fa-shield-check"></i>
+                                <span>Seguridad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Showcase: Real Case Study (Sabor Resuelto) -->
+        <section class="section portfolio-section" id="portafolio">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">CASO DE ÉXITO DESTACADO</span>
+                    <h2 class="section-title">
+                        Nuestros desarrollos en <span class="gradient-text">acción real</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Mirá cómo plasmamos diseño responsive, catálogo digital y facilidad de pedidos en proyectos operativos.
+                    </p>
+                </div>
+
+                <div class="case-study-card">
+                    <div class="case-study-visual">
+                        <div class="browser-frame portfolio-browser">
+                            <div class="browser-header">
+                                <div class="browser-dots">
+                                    <span class="dot dot-red"></span>
+                                    <span class="dot dot-yellow"></span>
+                                    <span class="dot dot-green"></span>
+                                </div>
+                                <div class="browser-address-bar">
+                                    <i class="fa-solid fa-lock"></i>
+                                    <span>https://sabor-resuelto.vercel.app</span>
+                                    <span class="status-chip chip-live"><i class="fa-solid fa-circle"></i> EN VIVO</span>
+                                </div>
+                                <a href="https://sabor-resuelto.vercel.app" target="_blank" rel="noopener noreferrer" class="browser-external-link" title="Abrir en pestaña nueva">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                            <div class="browser-body portfolio-image-container">
+                                <img src="assets/sabor-resuelto-preview.png" alt="Captura oficial de Sabor Resuelto - Catálogo y web de viandas saludables en Mendoza" class="portfolio-screen-img">
+                                <div class="portfolio-overlay">
+                                    <a href="https://sabor-resuelto.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-emerald-solid">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Abrir sitio web oficial
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini Floating Card -->
+                        <div class="case-metric-card">
+                            <div class="metric-icon"><i class="fa-solid fa-utensils"></i></div>
+                            <div>
+                                <strong class="metric-title">Sabor Resuelto</strong>
+                                <span class="metric-sub">Viandas Saludables • Mendoza</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="case-study-info">
+                        <div class="case-badge">
+                            <i class="fa-solid fa-star"></i> DISEÑO WEB PARA EMPRENDIMIENTO GASTRONÓMICO
+                        </div>
+                        <h3 class="case-title">Sabor Resuelto — Catálogo Web & Sistema de Pedidos</h3>
+                        <p class="case-text">
+                            Desarrollamos una experiencia digital completa para la marca mendocina de viandas y packs semanales. El sitio web resuelve la rutina de los usuarios permitiéndoles explorar las especialidades de la semana y solicitar pedidos en un solo clic directo a WhatsApp.
+                        </p>
+
+                        <div class="case-highlights">
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <div>
+                                    <strong>Catálogo Digital de Platos</strong>
+                                    <p>Presentación atractiva de recetas, packs semanales y opciones especiales.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <div>
+                                    <strong>100% Adaptado a Celulares</strong>
+                                    <p>Diseño optimizado para compras rápidas desde el teléfono del cliente.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <div>
+                                    <strong>Integración con WhatsApp</strong>
+                                    <p>Conversión directa sin pasarelas engorrosas ni comisiones extrañas.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="case-tags">
+                            <span class="tag">Catálogo Web</span>
+                            <span class="tag">Gastronomía</span>
+                            <span class="tag">Mobile-First</span>
+                            <span class="tag">WhatsApp Direct</span>
+                            <span class="tag">Mendoza</span>
+                        </div>
+
+                        <div class="case-actions">
+                            <a href="https://sabor-resuelto.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-emerald-solid">
+                                Visitar sabor-resuelto.vercel.app <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20vi%20el%20trabajo%20de%20Sabor%20Resuelto%20y%20quiero%20cotizar%20un%20sitio%20similar%20para%20mi%20negocio" 
+                               class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+                                Quiero una web de este estilo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Callout for Next Project -->
+                <div class="next-project-banner">
+                    <div class="next-project-text">
+                        <h4>¿Querés que tu marca sea el próximo caso de éxito?</h4>
+                        <p>Diseñamos tu sitio web con el mismo nivel de dedicación, velocidad y acabado profesional.</p>
+                    </div>
+                    <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20cotizar%20el%20sitio%20web%20para%20mi%20proyecto" 
+                       class="btn btn-emerald-outline" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i> Hablar con un desarrollador
                     </a>
-                    <span class="cta-microtext"
-                        style="display: block; margin-top: 10px; color: var(--color-text-secondary); font-size: 0.9em;">Respuesta
-                        en menos de 24 horas • Sin compromiso</span>
                 </div>
             </div>
-            <!-- <p class="final-cta-guarantee"></p> -->
-        </div>
-    </section>
+        </section>
+
+        <!-- Process Section ("Así trabajamos") -->
+        <section class="section process-section" id="proceso">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">METODOLOGÍA TRANSPARENTE</span>
+                    <h2 class="section-title">
+                        Cómo desarrollamos tu web en <span class="gradient-text">4 pasos sencillos</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Un proceso claro, sin tecnicismos innecesarios y con entregas puntuales.
+                    </p>
+                </div>
+
+                <div class="process-grid">
+                    <div class="process-card">
+                        <div class="step-badge">01</div>
+                        <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3 class="step-title">Relevamiento & Estrategia</h3>
+                        <p class="step-desc">
+                            Conversamos sobre tu modelo de negocio, tus clientes objetivo y el tipo de sitio web (landing, catálogo o web corporativa) que mejor rentabilidad te dará.
+                        </p>
+                    </div>
+
+                    <div class="process-card">
+                        <div class="step-badge">02</div>
+                        <div class="step-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                        <h3 class="step-title">Diseño de Estructura & UX</h3>
+                        <p class="step-desc">
+                            Maquetamos la identidad visual, jerarquía de textos y flujos de navegación para que el usuario encuentre todo con facilidad y decida contactarte.
+                        </p>
+                    </div>
+
+                    <div class="process-card">
+                        <div class="step-badge">03</div>
+                        <div class="step-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="step-title">Programación & Blindaje</h3>
+                        <p class="step-desc">
+                            Escribimos código limpio, implementamos la adaptación a celulares y tablets, configuramos certificados de seguridad SSL y testeamos la velocidad.
+                        </p>
+                    </div>
+
+                    <div class="process-card highlight-step">
+                        <div class="step-badge">04</div>
+                        <div class="step-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <h3 class="step-title">Lanzamiento & Soporte</h3>
+                        <p class="step-desc">
+                            Publicamos tu web en su dominio definitivo, verificamos todos los botones de WhatsApp y formularios, y te dejamos el sitio 100% listo para captar clientes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- High-Impact CTA Banner -->
+        <section class="section cta-banner-section">
+            <div class="container">
+                <div class="cta-banner-box">
+                    <div class="cta-banner-content">
+                        <span class="badge-pill">
+                            <span class="badge-dot"></span> PRESUPUESTOS EN MENOS DE 24 HS
+                        </span>
+                        <h2 class="cta-banner-title">
+                            ¿Listo para llevar tu presencia web al siguiente nivel?
+                        </h2>
+                        <p class="cta-banner-text">
+                            Dejá atrás las páginas genéricas que nadie visita. Construyamos una herramienta digital potente que hable bien de tu marca y multiplique tus contactos.
+                        </p>
+                        <div class="cta-banner-actions">
+                            <a href="https://wa.me/5492613387829?text=Hola%20BUKY.IA%2C%20quiero%20cotizar%20el%20desarrollo%20de%20mi%20sitio%20web" 
+                               class="btn btn-emerald-solid btn-lg" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-whatsapp"></i> Iniciar cotización por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section faq-section" id="faq">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">DUDAS RESUELTAS</span>
+                    <h2 class="section-title">Preguntas Frecuentes</h2>
+                    <p class="section-subtitle">
+                        Todo lo que necesitás saber antes de empezar el desarrollo de tu sitio web.
+                    </p>
+                </div>
+
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Cuánto tiempo demora el desarrollo de una web?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Una <strong>Landing Page</strong> suele estar lista y operativa en un plazo estimado de 5 a 10 días hábiles. Proyectos como <strong>Catálogos Web</strong> o <strong>Sitios Empresariales</strong> suelen requerir entre 10 y 20 días hábiles, dependiendo del volumen de contenidos e integraciones. Te daremos un cronograma claro antes de iniciar.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Cómo se cotiza cada proyecto?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Trabajamos con presupuestos a medida según los requerimientos de tu marca (cantidad de secciones, catálogo de productos, integraciones específicas). Al contactarnos por WhatsApp, relevamos tus necesidades en 5 minutos y te enviamos una propuesta formal y transparente sin compromiso.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿La web funcionará perfecto en celulares y tablets?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Absolutamente. Desarrollamos bajo el principio <strong>Mobile-First</strong>. Tu web se adaptará automáticamente a cualquier tamaño de pantalla (celulares de cualquier gama, tablets, notebooks y monitores grandes), garantizando que ningún cliente tenga problemas para leerte o comprarte.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Incluye certificado de seguridad SSL?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Sí. Todos nuestros desarrollos se entregan con protocolo seguro HTTPS y certificado SSL activo (el candado verde en la barra del navegador). Esto protege la información de tus usuarios y evita las advertencias de "sitio no seguro" de Google.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Necesito tener dominio y hosting previos?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                No es obligatorio. Si ya tenés dominio (.com o .com.ar) o hosting, trabajamos sobre tu infraestructura. Si aún no tenés nada, te asesoramos paso a paso para registrarlos a tu nombre sin sobrecostos innecesarios.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Puedo actualizar los platos o productos de mi catálogo después?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Sí. Estructuramos la web para que sea fácilmente actualizable. Además, ofrecemos planes de soporte y mantenimiento mensual para que nosotros nos encarguemos de actualizar tus precios, nuevos productos o promociones mientras vos te ocupás de tu negocio.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Quote Generator Form Section -->
+        <section class="section quote-section" id="contacto">
+            <div class="container">
+                <div class="quote-card-grid">
+                    <div class="quote-info-side">
+                        <span class="section-tag">CONTACTO DIRECTO</span>
+                        <h2 class="section-title">Contanos sobre tu proyecto</h2>
+                        <p class="section-subtitle">
+                            Completá los datos básicos para que el mensaje a WhatsApp salga listo y personalizado, o escribinos directamente.
+                        </p>
+
+                        <div class="contact-info-list">
+                            <div class="contact-info-item">
+                                <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                                <div>
+                                    <span class="info-label">WhatsApp Directo</span>
+                                    <a href="https://wa.me/5492613387829" target="_blank" rel="noopener noreferrer" class="info-val">+54 9 261 338-7829</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span class="info-label">Ubicación</span>
+                                    <span class="info-val">Mendoza, Argentina • Clientes en todo el país</span>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <span class="info-label">Horario de Atención</span>
+                                    <span class="info-val">Lunes a Sábado de 09:00 a 20:00 hs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quote-form-side">
+                        <form id="quickQuoteForm" class="quote-form">
+                            <div class="form-group">
+                                <label for="clientName">Tu Nombre o Nombre de tu Marca</label>
+                                <input type="text" id="clientName" placeholder="Ej: Lucas / Tienda Mendoza" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="projectType">Tipo de Sitio Web que Necesitás</label>
+                                <select id="projectType" required>
+                                    <option value="Landing Page de Alta Conversión">Landing Page de Alta Conversión</option>
+                                    <option value="Catálogo Web / Menú Digital">Catálogo Web / Menú Digital Interactivo</option>
+                                    <option value="Página Web Empresarial / Corporativa">Página Web Empresarial / Corporativa</option>
+                                    <option value="Sitio Web para Emprendimiento">Sitio Web para Emprendimiento</option>
+                                    <option value="Otro tipo de desarrollo web">Otro tipo de desarrollo web</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="projectDetails">Breve detalle o duda (opcional)</label>
+                                <textarea id="projectDetails" rows="3" placeholder="Ej: Ya tengo logo y quiero catálogo de productos con pedidos a WhatsApp..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-emerald-solid btn-block btn-lg">
+                                <i class="fa-brands fa-whatsapp"></i> Enviar consulta por WhatsApp
+                            </button>
+                            <span class="form-microtext"><i class="fa-solid fa-shield-check"></i> Sin compromiso • Te responderemos a la brevedad</span>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <h3>BUKY.IA</h3>
-                    <p>Sistemas web estratégicos orientados a conversión.</p>
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand-col">
+                    <a href="#inicio" class="footer-brand">
+                        BUKY<span class="brand-accent">.IA</span>
+                    </a>
+                    <p class="footer-description">
+                        Estudio especializado en desarrollo web estratégico, landing pages, catálogos digitales y sitios corporativos orientados a la conversión.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="https://wa.me/5492613387829" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://linkedin.com/in/maría-ayelén-segreti-650998399/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
                 </div>
-                <div class="footer-links">
-                    <div class="legal-links">
-                        <a href="legal/privacy.html">Política de Privacidad</a>
-                        <a href="legal/terms.html">Aviso Legal</a>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://linkedin.com/in/maría-ayelén-segreti-650998399/" target="_blank"
-                            rel="noopener noreferrer">LinkedIn</a>
-                        <a href="https://wa.me/5492613387829" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-                    </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Soluciones Web</h4>
+                    <ul>
+                        <li><a href="#servicios">Landing Pages</a></li>
+                        <li><a href="#servicios">Catálogos Web</a></li>
+                        <li><a href="#servicios">Páginas Empresariales</a></li>
+                        <li><a href="#servicios">Webs para Emprendimientos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Navegación</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#diferenciales">Estándares</a></li>
+                        <li><a href="#portafolio">Portafolio</a></li>
+                        <li><a href="#proceso">Metodología</a></li>
+                        <li><a href="#faq">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Contacto</h4>
+                    <ul>
+                        <li><a href="https://wa.me/5492613387829" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> +54 9 261 338-7829</a></li>
+                        <li><span>Mendoza, Argentina</span></li>
+                        <li><span class="badge-status-dot">Disponibilidad para nuevos proyectos</span></li>
+                    </ul>
                 </div>
             </div>
+
             <div class="footer-bottom">
-                <p>&copy; 2026 BUKY.IA. Todos los derechos reservados.</p>
+                <p>&copy; 2026 BUKY.IA — Todos los derechos reservados. Especialistas en Desarrollo Web.</p>
+                <div class="footer-legal">
+                    <a href="legal/terms.html">Términos y Condiciones</a>
+                    <span class="separator">•</span>
+                    <a href="legal/privacy.html">Política de Privacidad</a>
+                </div>
             </div>
         </div>
     </footer>
 
+    <!-- Scripts -->
     <script src="script.js"></script>
 </body>
-
-
 </html>
