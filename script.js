@@ -9,7 +9,7 @@
  */
 const BUKY_CONFIG = {
     // Número oficial de WhatsApp de BUKY.IA (Confirmado en proyecto: Mendoza, Argentina)
-    whatsappNumber: '5492613387829',
+    whatsappNumber: '5492612553772',
 
     // Endpoint opcional para recepción de presupuestos vía correo/backend (ej: Formspree, Resend o Webhook).
     // Si permanece en null, el formulario procesa el despacho asistido directo por WhatsApp.
@@ -230,7 +230,7 @@ function initQuoteForm() {
                     showStatusMessage('success', '¡Solicitud enviada correctamente! Nos comunicaremos con vos a la brevedad para coordinar la propuesta.');
                     form.reset();
                 } else {
-                    showStatusMessage('error', 'Ocurrió un error al procesar el envío. Por favor, escribinos directamente por WhatsApp al +54 9 261 338-7829.');
+                    showStatusMessage('error', 'Ocurrió un error al procesar el envío. Por favor, escribinos directamente por WhatsApp al +54 9 261 255-3772.');
                 }
             } catch (err) {
                 showStatusMessage('error', 'No se pudo conectar con el servidor de correo. Te invitamos a enviarnos tu consulta directamente por WhatsApp.');
@@ -259,12 +259,20 @@ _Solicitud enviada desde buky-ia.vercel.app_`;
             const encodedWa = encodeURIComponent(waMessage);
             const waUrl = `https://wa.me/${BUKY_CONFIG.whatsappNumber}?text=${encodedWa}`;
 
-            // Open WhatsApp window
-            window.open(waUrl, '_blank', 'noopener,noreferrer');
+            // Open WhatsApp window with popup-blocker safeguard
+            const newWindow = window.open(waUrl, '_blank', 'noopener,noreferrer');
 
-            // Show informative status box
+            // Show informative status box with fallback link
             showStatusMessage('success', 
-                '<strong>¡Solicitud preparada!</strong> Hemos abierto WhatsApp con todos los datos de tu proyecto listos para enviar con un solo toque. También podés escribirnos al <strong>+54 9 261 338-7829</strong> si preferís contactarnos más tarde.');
+                `<strong>¡Solicitud preparada!</strong> Hemos abierto WhatsApp con todos los datos de tu proyecto listos para enviar con un solo toque.<br>
+                <div style="margin-top: 0.85rem;">
+                    <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="display: inline-flex;">
+                        <i class="fa-brands fa-whatsapp"></i> Si no se abrió automáticamente, tocá acá
+                    </a>
+                </div>
+                <p style="margin-top: 0.65rem; font-size: 0.82rem; color: var(--color-text-secondary);">
+                    También podés escribirnos al <strong>+54 9 261 255-3772</strong> cuando lo desees.
+                </p>`);
             
             form.reset();
         }
